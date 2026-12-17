@@ -1,0 +1,26 @@
+# Environment variables (never commit credentials)
+.env
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Logs and generated outputs (keep raw source & directory structure via .gitkeep if needed)
+logs/*.log
+logs/*.txt
+data/processed/*.csv
+data/rejected/*.csv
+
+# Power BI local temp/cache files
+*.pbix~
+*.pbit~
+
+# IDE / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

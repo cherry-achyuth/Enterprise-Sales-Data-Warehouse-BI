@@ -1,0 +1,53 @@
+ProductID,ProductName,Category,SubCategory,Brand,UnitCost,ListPrice
+PROD-0001,SoundCore Wireless Mouse,Electronics,Monitors,SoundCore,184.5,296.29
+PROD-0002,ErgoSpace Ergonomic Office Chair,Furniture,Desks,ErgoSpace,179.65,241.8
+PROD-0003,ProFile A4 Copy Paper Ream,Office Supplies,Art,ProFile,25.06,42.27
+PROD-0004,NorthPeak Laptop Backpack,Apparel,Bags,NorthPeak,23.33,38.8
+PROD-0005,VisionPro Mechanical Keyboard,Electronics ,Monitors,VisionPro,197.39,291.22
+PROD-0006,ComfortLine Standing Desk Frame,Furniture,Desks,ComfortLine,67.73,87.68
+PROD-0007,DeskMate Heavy Duty Binder,Office Supplies,Storage,DeskMate,5.11,7.08
+PROD-0008,TrailGear All-Weather Jacket,Apparel,Outerwear,TrailGear,76.8,118.72
+PROD-0009,VisionPro USB-C Hub,Electronics,Accessories,VisionPro,168.05,236.26
+PROD-0010,UrbanLiving Wooden Bookcase,FURNITURE,Chairs,UrbanLiving,254.0,377.81
+PROD-0011,PaperPlus Gel Pen Pack,Office Supplies,Paper,PaperPlus,29.02,46.06
+PROD-0012,MetroWear Formal Cotton Shirt,Apparel,Footwear,MetroWear,84.61,109.58
+PROD-0013,ApexCompute Noise Cancelling Headphones,Electronics,Computers,ApexCompute,243.9,322.16
+PROD-0014,OakCraft Conference Table,Furniture,Desks,OakCraft,102.72,167.09
+PROD-0015,ProFile Desk Organizer Tray,Office-Supplies,Art,ProFile,9.64,12.97
+PROD-0016,MetroWear Canvas Messenger Bag,Apparel,Workwear,MetroWear,59.32,90.77
+PROD-0017,SoundCore Bluetooth Speaker,Electronics,Computers,SoundCore,274.5,389.11
+PROD-0018,UrbanLiving Mesh Task Chair,Furniture,Chairs,UrbanLiving,82.29,134.34
+PROD-0019,PaperPlus Whiteboard Marker Set,Office Supplies,Paper,PaperPlus,37.74,63.69
+PROD-0020,MetroWear Casual Sneakers,APPAREL,Outerwear,MetroWear,32.72,52.82
+PROD-0021,VisionPro 27-Inch IPS Monitor,Electronics,Monitors,VisionPro,55.25,87.14
+PROD-0022,ComfortLine Folding Study Desk,Furniture,Tables,ComfortLine,169.3,267.12
+PROD-0023,ClearNote Archival Storage Box,Office Supplies,Art,ClearNote,21.53,30.37
+PROD-0024,TrailGear Merino Knit Sweater,Apparel,Bags,TrailGear,90.87,130.29
+PROD-0025,VoltTech Laptop Stand,Elec.,Accessories,VoltTech,209.5,313.3
+PROD-0026,OakCraft Filing Cabinet,Furniture,Tables,OakCraft,104.9,155.45
+PROD-0027,DeskMate Sticky Notes Cube,Office Supplies,Art,DeskMate,13.13,21.92
+PROD-0028,TrailGear Travel Duffel Bag,Apparel,Outerwear,TrailGear,58.99,88.96
+PROD-0029,ApexCompute Webcam HD,Electronics,Accessories,ApexCompute,30.04,47.29
+PROD-0030,ComfortLine Monitor Riser Shelf, furniture,Chairs,ComfortLine,79.17,133.25
+PROD-0031,PaperPlus Thermal Label Roll,Office Supplies,Paper,PaperPlus,37.72,55.87
+PROD-0032,MetroWear Chino Trousers,Apparel,Footwear,MetroWear,25.2,43.3
+PROD-0033,ApexCompute Portable SSD 1TB,Electronics,Accessories,ApexCompute,189.5,264.86
+PROD-0034,UrbanLiving Executive Leather Chair,Furniture,Desks,UrbanLiving,59.24,93.25
+PROD-0035,DeskMate Acrylic Pen Holder,office supplies,Art,DeskMate,26.29,42.35
+PROD-0036,MetroWear Structured Blazer,Apparel,Bags,MetroWear,18.47,28.8
+PROD-0037,VisionPro Ergonomic Mouse,Electronics,Accessories,VisionPro,20.11,28.99
+PROD-0038,OakCraft Corner Computer Desk,Furniture,Tables,OakCraft,235.86,354.86
+PROD-0039,DeskMate Clipboard Set,Office Supplies,Art,DeskMate,7.04,11.68
+PROD-0040,NorthPeak Waterproof Tote,apparel & wear,Footwear,NorthPeak,42.51,60.39
+PROD-0041,SoundCore Gaming Headset,Electronics,Audio,SoundCore,35.92,55.49
+PROD-0042,ErgoSpace Reception Side Table,Furniture,Tables,ErgoSpace,141.58,195.4
+PROD-0043,DeskMate Laminating Pouches,Office Supplies,Art,DeskMate,24.95,37.12
+PROD-0044,MetroWear Leather Belt,Apparel,Workwear,MetroWear,86.42,116.3
+PROD-0045,VoltTech Smart Desk Lamp,ELECTRONICS,Monitors,VoltTech,110.1,163.15
+PROD-0046,ErgoSpace Storage Credenza,Furniture,Bookcases,ErgoSpace,222.27,310.43
+PROD-0047,ProFile Shredder Oil Pack,Office Supplies,Paper,ProFile,32.83,52.18
+PROD-0048,TrailGear Corporate Polo Shirt,Apparel,Outerwear,TrailGear,54.97,83.53
+PROD-0049,VisionPro Docking Station,Electronics,Computers,VisionPro,187.3,308.74
+PROD-0050,ErgoSpace Ergonomic Office Chair,furniture,Tables,ErgoSpace,151.12,210.56
+PROD-0004,NorthPeak Laptop Backpack,Apparel,Bags,NorthPeak,23.33,38.8
+PROD-0018,UrbanLiving Mesh Task Chair,Furniture,Chairs,UrbanLiving,82.29,134.34

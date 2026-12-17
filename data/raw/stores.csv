@@ -1,0 +1,6 @@
+StoreID,StoreName,StoreType,City,State,Region,OpenDate
+STR-001,North Flagship Delhi,Flagship,Delhi,Delhi,North,2020-03-15
+STR-002,South Hub Bengaluru,Flagship,Bengaluru,Karnataka,South,2020-07-01
+STR-003,West Metro Mumbai,Superstore,Mumbai,Maharashtra,West,2021-02-10
+STR-004,East Express Kolkata,Express,Kolkata,West Bengal,East,2021-11-20
+STR-005,West Tech Pune,Standard,Pune,Maharashtra,West,2022-05-12
